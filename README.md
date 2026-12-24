@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hey folks, I'm DuneDelgado 🔧
 
-<!--
-**DuneDelgado/DuneDelgado** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Graphics programmer. Building cool things on the internet.
 
-Here are some ideas to get you started:
+- 🌱 Learning Slovak and Hindi
+- 📍 Based in Busan South Korea
+- automation
+- clean code
+- C++
+- Python
+- HTML & CSS
+- Bash
+- TypeScript & Next.js
+- Julia
+- Python & pandas
+- 🔨 Building an open-source library
+- 📚 Learning Python and Bash
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+_Thanks for reading — feel free to look around._
